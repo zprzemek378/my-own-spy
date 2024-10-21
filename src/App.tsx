@@ -1,7 +1,7 @@
 import {
   Navigate,
   Route,
-  BrowserRouter as Router,
+  HashRouter as Router,
   Routes,
 } from "react-router-dom";
 import SelectNumberOfPlayers from "./components/SelectNumberOfPlayers";
@@ -47,7 +47,7 @@ function App() {
   return (
     <ThemeProvider theme={muiTheme}>
       {showResultsBar && <ResultsBar names={names} points={points} />}
-      <Router basename="/my-own-spy">
+      <Router>
         <Routes>
           <Route path="/" element={<Begin />} />
           <Route
